@@ -1,0 +1,13 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate.backup
+*.tfstate.*
+terraform.tfvars
+
+# Test files
+test.json
+
+# Zip files
+lambdas/*.zip
